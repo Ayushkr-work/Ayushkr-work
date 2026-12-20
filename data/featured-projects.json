@@ -1,1 +1,55 @@
-{"projects":[{"description":"Full-stack college ERP built as separate React frontend and Node.js/Express backend repositories, with modules for students, faculty, fees, library, placements, results, timetable, leaves, notices, helpdesk and AI-assisted workflows.","links":[{"label":"Frontend","repo":"Ayushkr-work/hackstack_scholrerp_proj","url":"https://github.com/Ayushkr-work/hackstack_scholrerp_proj"},{"label":"Backend","repo":"Ayushkr-work/hackstack_scholrerp_backend","url":"https://github.com/Ayushkr-work/hackstack_scholrerp_backend"}],"name":"ScholarERP","stack":["React","Tailwind CSS","Node.js","Express","MySQL","JWT"]},{"description":"Python solutions to NeetCode-style data structures and algorithms problems, organised by problem, covering patterns such as hashing, arrays and two pointers.","links":[{"label":"Repository","repo":"Ayushkr-work/code-submissions","url":"https://github.com/Ayushkr-work/code-submissions"}],"name":"Code Submissions","stack":["Python","Data Structures","Algorithms"]},{"description":"A browser-based Tic-Tac-Toe game built with HTML, CSS and JavaScript, focused on game state, turn handling and win detection.","links":[{"label":"Repository","repo":"Ayushkr-work/tic-tac-toe","url":"https://github.com/Ayushkr-work/tic-tac-toe"}],"name":"Tic-Tac-Toe","stack":["HTML5","CSS3","JavaScript"]}]}
+{
+  "projects": [
+    {
+      "name": "ScholarERP",
+      "description": "Full-stack college ERP in a single monorepo \u2014 React frontend and Node.js/Express backend with MySQL, covering students, faculty, fees, library, placements, results, timetable, leaves, notices, helpdesk and AI-assisted workflows.",
+      "stack": [
+        "React",
+        "Tailwind CSS",
+        "Node.js",
+        "Express",
+        "MySQL",
+        "JWT"
+      ],
+      "links": [
+        {
+          "label": "Repository",
+          "repo": "Ayushkr-work/scholar-erp",
+          "url": "https://github.com/Ayushkr-work/scholar-erp"
+        }
+      ]
+    },
+    {
+      "description": "Python solutions to NeetCode-style data structures and algorithms problems, organised by problem, covering patterns such as hashing, arrays and two pointers.",
+      "links": [
+        {
+          "label": "Repository",
+          "repo": "Ayushkr-work/code-submissions",
+          "url": "https://github.com/Ayushkr-work/code-submissions"
+        }
+      ],
+      "name": "Code Submissions",
+      "stack": [
+        "Python",
+        "Data Structures",
+        "Algorithms"
+      ]
+    },
+    {
+      "description": "A browser-based Tic-Tac-Toe game built with HTML, CSS and JavaScript, focused on game state, turn handling and win detection.",
+      "links": [
+        {
+          "label": "Repository",
+          "repo": "Ayushkr-work/tic-tac-toe",
+          "url": "https://github.com/Ayushkr-work/tic-tac-toe"
+        }
+      ],
+      "name": "Tic-Tac-Toe",
+      "stack": [
+        "HTML5",
+        "CSS3",
+        "JavaScript"
+      ]
+    }
+  ]
+}

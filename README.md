@@ -63,13 +63,13 @@ Git · GitHub · VS Code · Postman
 
 <!-- FEATURED:START -->
 
-### [ScholarERP](https://github.com/Ayushkr-work/hackstack_scholrerp_proj)
+### [ScholarERP](https://github.com/Ayushkr-work/scholar-erp)
 
-Full-stack college ERP built as separate React frontend and Node.js/Express backend repositories, with modules for students, faculty, fees, library, placements, results, timetable, leaves, notices, helpdesk and AI-assisted workflows.
+Full-stack college ERP in a single monorepo — React frontend and Node.js/Express backend with MySQL, covering students, faculty, fees, library, placements, results, timetable, leaves, notices, helpdesk and AI-assisted workflows.
 
 **Stack:** React · Tailwind CSS · Node.js · Express · MySQL · JWT
 
-[Frontend](https://github.com/Ayushkr-work/hackstack_scholrerp_proj) · [Backend](https://github.com/Ayushkr-work/hackstack_scholrerp_backend)
+[Repository](https://github.com/Ayushkr-work/scholar-erp)
 
 ### [Code Submissions](https://github.com/Ayushkr-work/code-submissions)
 
