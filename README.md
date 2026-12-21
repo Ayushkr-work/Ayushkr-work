@@ -71,6 +71,14 @@ Full-stack college ERP in a single monorepo — React frontend and Node.js/Expre
 
 [Repository](https://github.com/Ayushkr-work/scholar-erp)
 
+### [AI Finance Tracker](https://github.com/Ayushkr-work/ai-finance-tracker)
+
+Full-stack personal finance tracker with an AI money assistant — monthly/yearly spending dashboard, budgets, goals, multi-wallet, splits, recurring expenses, receipt scan, anomaly alerts and monthly money story.
+
+**Stack:** React · Tailwind CSS · Node.js · Express · MySQL · Gemini API · Docker
+
+[Repository](https://github.com/Ayushkr-work/ai-finance-tracker)
+
 ### [Code Submissions](https://github.com/Ayushkr-work/code-submissions)
 
 Python solutions to NeetCode-style data structures and algorithms problems, organised by problem, covering patterns such as hashing, arrays and two pointers.

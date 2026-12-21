@@ -20,6 +20,26 @@
       ]
     },
     {
+      "name": "AI Finance Tracker",
+      "description": "Full-stack personal finance tracker with an AI money assistant \u2014 monthly/yearly spending dashboard, budgets, goals, multi-wallet, splits, recurring expenses, receipt scan, anomaly alerts and monthly money story.",
+      "stack": [
+        "React",
+        "Tailwind CSS",
+        "Node.js",
+        "Express",
+        "MySQL",
+        "Gemini API",
+        "Docker"
+      ],
+      "links": [
+        {
+          "label": "Repository",
+          "repo": "Ayushkr-work/ai-finance-tracker",
+          "url": "https://github.com/Ayushkr-work/ai-finance-tracker"
+        }
+      ]
+    },
+    {
       "description": "Python solutions to NeetCode-style data structures and algorithms problems, organised by problem, covering patterns such as hashing, arrays and two pointers.",
       "links": [
         {
