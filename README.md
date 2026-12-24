@@ -79,6 +79,14 @@ Full-stack personal finance tracker with an AI money assistant — monthly/yearl
 
 [Repository](https://github.com/Ayushkr-work/ai-finance-tracker) · [Live Demo](https://ai-finance-tracker-t8yb.onrender.com)
 
+### [ScamShield — AI Scam Detector](https://github.com/Ayushkr-work/scamshield)
+
+AI-powered scam detector that helps users identify suspicious messages and links and stay safe online.
+
+**Stack:** React · Node.js · Gemini API · Cybersecurity
+
+[Repository](https://github.com/Ayushkr-work/scamshield) · [Live Demo](https://scamshield-lzmu.onrender.com)
+
 ### [Code Submissions](https://github.com/Ayushkr-work/code-submissions)
 
 Python solutions to NeetCode-style data structures and algorithms problems, organised by problem, covering patterns such as hashing, arrays and two pointers.
