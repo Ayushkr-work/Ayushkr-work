@@ -69,7 +69,7 @@ Full-stack college ERP in a single monorepo — React frontend and Node.js/Expre
 
 **Stack:** React · Tailwind CSS · Node.js · Express · MySQL · JWT
 
-[Repository](https://github.com/Ayushkr-work/scholar-erp)
+[Repository](https://github.com/Ayushkr-work/scholar-erp) · [Live Demo](https://scholar-erp.onrender.com)
 
 ### [AI Finance Tracker](https://github.com/Ayushkr-work/ai-finance-tracker)
 
@@ -77,7 +77,7 @@ Full-stack personal finance tracker with an AI money assistant — monthly/yearl
 
 **Stack:** React · Tailwind CSS · Node.js · Express · MySQL · Gemini API · Docker
 
-[Repository](https://github.com/Ayushkr-work/ai-finance-tracker)
+[Repository](https://github.com/Ayushkr-work/ai-finance-tracker) · [Live Demo](https://ai-finance-tracker-t8yb.onrender.com)
 
 ### [Code Submissions](https://github.com/Ayushkr-work/code-submissions)
 
